@@ -15,9 +15,9 @@ Free at home, [$50 a year](https://thatonecopy.lunarwerx.com/#pricing) for each 
 ## Everything it does
 
 <table>
-<tr><td valign="top" width="33%"><h4>Copy and move</h4><ul><li>Folders, files, or both</li><li>To many places from one read</li><li>Many small files at once</li><li>Speed limit</li><li>Pause, and a queue</li><li>Instant copies on one drive</li><li>Very long paths</li><li>Keeps permissions and hidden data</li><li>Safe move</li></ul></td><td valign="top" width="33%"><h4>Be sure</h4><ul><li>Checks every copy</li><li>Fixes a wrong copy by itself</li><li>Goes on checking when a drive returns</li><li>No half files</li><li>Checks an old copy again</li><li>SHA-256, BLAKE3, XXH3, MD5, .sfv</li><li>Signed proof (Work)</li></ul></td><td valign="top" width="33%"><h4>Back up</h4><ul><li>When you plug the drive in (Plus)</li><li>At a time, or every few minutes (Plus)</li><li>A folder for each day (Plus)</li><li>Keeps the last 3, 7, 14 or 30 (Plus)</li><li>Makes up for a missed run (Plus)</li><li>Files that are open elsewhere (Plus)</li><li>Email when something fails (Plus)</li></ul></td></tr>
-<tr><td valign="top" width="33%"><h4>Keep folders the same</h4><ul><li>Update: only what changed</li><li>Mirror: also removes what you deleted</li><li>Sync: both ways (Plus)</li><li>Both sides changed? Keeps both</li><li>Compares two folders</li><li>Shows it before it happens</li></ul></td><td valign="top" width="33%"><h4>Names and choices</h4><ul><li>Adds to every name</li><li>Find and replace in names</li><li>All into one folder</li><li>Repairs bad names</li><li>Only some files</li><li>Skips system clutter</li><li>Stores the same file twice only once</li></ul></td><td valign="top" width="33%"><h4>A file is already there</h4><ul><li>Replace if newer or larger</li><li>Replace if different</li><li>Keep both</li><li>Old one to the Recycle Bin</li><li>Keep every old version</li><li>Never replace</li></ul></td></tr>
-<tr><td valign="top" width="33%"><h4>When something is in the way</h4><ul><li>Names the program that has it open</li><li>Tries failed files again</li><li>Waits for a loose drive</li><li>Waits when a drive is full</li><li>Goes on after a restart</li><li>Undo</li></ul></td><td valign="top" width="33%"><h4>See what happened</h4><ul><li>Live speed</li><li>The slowest files</li><li>A list of everything before</li><li>Reports for web, Excel, JSON</li><li>A small window in the corner</li><li>Light, dark, soft dark, black</li></ul></td><td valign="top" width="33%"><h4>Fits in with the rest</h4><ul><li>In the right-click menu</li><li>Saved setups and folders</li><li>Starts your program afterwards</li><li>A command for scripts: t1c</li><li>16 tools for AI assistants (MCP)</li><li>Same settings on every PC (Work)</li><li>Setup or single file</li><li>Updates itself</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Copy and move</h4>One place or many, in one go.<ul><li>Files, folders, or both</li><li>Several places at once</li><li>Many small files at once</li><li>Speed limit</li><li>Pause and queue</li><li>Instant copies on supported drives</li><li>Very long file paths</li><li>Keeps permissions</li><li>Moves: the original goes last</li></ul></td><td valign="top" width="33%"><h4>Checking</h4>Every copy is read back and compared.<ul><li>Checks every copy</li><li>Repairs a bad copy</li><li>Waits to check a drive you pulled out</li><li>Never leaves half a file</li><li>Rechecks old copies</li><li>Checksum lists: SHA-256, MD5 and more</li><li>Signed proof of a copy (Work)</li></ul></td><td valign="top" width="33%"><h4>Back up</h4>Set it once. It runs by itself.<ul><li>When you plug in a drive (Plus)</li><li>At a set time (Plus)</li><li>A dated folder for each day (Plus)</li><li>Keeps only the newest ones (Plus)</li><li>Catches up on a missed run (Plus)</li><li>Copies open files (Plus)</li><li>Emails you when it fails (Plus)</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Sync folders</h4>Two folders, always alike.<ul><li>Update: copies what changed</li><li>Mirror: also deletes extras</li><li>Sync: both ways (Plus)</li><li>Both sides changed? Keeps both</li><li>Compares two folders</li><li>Shows the plan first</li></ul></td><td valign="top" width="33%"><h4>Rename and filter</h4>Rename and filter on the way.<ul><li>Adds text to names</li><li>Find and replace in names</li><li>Puts all files in one folder</li><li>Repairs names Windows refuses</li><li>Only some files, or all but some</li><li>Skips system clutter</li><li>Stores duplicates once</li></ul></td><td valign="top" width="33%"><h4>Existing files</h4>You decide what happens.<ul><li>Replace if newer or larger</li><li>Replace if different</li><li>Keep both</li><li>Old one to the Recycle Bin</li><li>Keep every version</li><li>Never replace</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Problems</h4>It waits, retries, and says why.<ul><li>Names the program using a file</li><li>Retries failed files</li><li>Waits for a drive to come back</li><li>Waits when a drive is full</li><li>Continues after a restart</li><li>Undo</li></ul></td><td valign="top" width="33%"><h4>Reports</h4>Every copy leaves a record.<ul><li>Live speed</li><li>Slowest files</li><li>History of every copy</li><li>Reports for web, Excel and JSON</li><li>Small window in the corner</li><li>Light and dark</li></ul></td><td valign="top" width="33%"><h4>Extras</h4>Works the way you do.<ul><li>Right-click menu in Explorer</li><li>Saved setups</li><li>Runs a program afterwards</li><li>Works in scripts</li><li>AI assistants can run it</li><li>Same settings on every PC (Work)</li><li>Runs without installing</li><li>Updates itself</li></ul></td></tr>
 </table>
 
 Plus and Work are [paid](#plans), the rest is free at home. Ten of these [run live on the website](https://thatonecopy.lunarwerx.com/#what).
@@ -62,40 +62,17 @@ Try Plus for 14 days and Work for 30. Both are in the program, under **Settings 
 
 ## Questions
 
-<details>
-<summary><b>How is it different from Explorer, TeraCopy, FreeFileSync or Robocopy?</b></summary>
+**Which PCs?** Windows 10 and 11, 64-bit.
 
-[This table](https://thatonecopy.lunarwerx.com/#compare) shows it. For Mac or Linux, or free two-way sync, take FreeFileSync.
+**Wait for the check?** No. It runs quietly by itself.
 
-</details>
+**Are my files sent anywhere?** No. They stay on your PC.
 
-<details>
-<summary><b>Which Windows, and why does it warn me?</b></summary>
+**Windows warns me?** It is new. Choose More info, then Run anyway.
 
-Windows 10 or 11, 64-bit. It warns about new programs: choose **More info**, then **Run anyway**. It is signed by LUNARWERX LLC.
+**Where are my settings?** In `%LOCALAPPDATA%\ThatOneCopy`.
 
-</details>
-
-<details>
-<summary><b>Does it need an account?</b></summary>
-
-It asks once, after 30 days. The account is free.
-
-</details>
-
-<details>
-<summary><b>What does it send?</b></summary>
-
-Nothing about your files. It looks for updates, and checks your account or plan with our server. Email reports go from your own mailbox.
-
-</details>
-
-<details>
-<summary><b>Where are my settings and history?</b></summary>
-
-In `%LOCALAPPDATA%\ThatOneCopy`. A folder called `data` beside the program keeps everything there.
-
-</details>
+**An account?** Free, and it asks once after 30 days.
 
 ## Ideas
 
