@@ -1,0 +1,18 @@
+# Changelog
+
+What changes in ThatOneCopy, newest first.
+
+## 0.7.3, 27 December 2026
+
+The first public version.
+
+- Copies, moves, updates and mirrors files and folders, to several places from one read.
+- Reads every copy back after copying, and copies it again if it came out different.
+- Goes on with the check when a drive that was pulled out is back, and tells you when you can unplug it.
+- Names the program that is using a file, and tries again just the files that failed.
+- Undo, compare two folders, check a list of checksums, and look at what a copy would do before it does it.
+- Plus: backups that run by themselves or when a drive is plugged in, backups by date, two folders kept the same both ways, files in use, and email reports.
+- Work: the same settings on every PC, and signed proof of what was copied.
+- `t1c` command, local web API and MCP server.
+- Dark, light and two more looks. A small window while it copies.
+- Updates itself, and is signed by LUNARWERX LLC.
