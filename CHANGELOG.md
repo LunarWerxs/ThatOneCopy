@@ -2,6 +2,10 @@
 
 What changes in ThatOneCopy, newest first.
 
+## 0.7.4, 27 December 2026
+
+- Fixed: after a screen went off and on, the small window could be three times its size and stay that way. It now goes back by itself.
+
 ## 0.7.3, 27 December 2026
 
 The first public version.
