@@ -50,6 +50,8 @@ We changed one byte of a 900 MB video on the backup drive.
 
 Big files are read a second time, and you need not wait for that. Average of three runs on 27 December 2026, version 0.7.2, on a rented PC (Windows Server 2025, 4 cores, 16 GB), between two virtual drives, nothing in memory beforehand.
 
+**Off a real hard disk it is the quickest of the three.** 2,000 scattered files, 18 TB Seagate to an SSD, version 0.7.5: **7.2 s** copied and checked, 10.6 s with Robocopy, 22.6 s with Windows. It reads them in the order they lie on the disk. When thousands of tiny files already lie neatly, Robocopy is quicker.
+
 ## Plans
 
 | | Price | For |

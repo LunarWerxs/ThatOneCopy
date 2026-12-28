@@ -2,6 +2,12 @@
 
 What changes in ThatOneCopy, newest first.
 
+## 0.7.5, 27 December 2026
+
+- Hard disks: files are read in the order they lie on the disk. Scattered small files copy to an SSD more than twice as fast, and about twice as fast to a hard disk.
+- Many small files copy faster on SSDs too, most of all with the check.
+- Fixed: some half-copied small files started over instead of going on.
+
 ## 0.7.4, 27 December 2026
 
 - Fixed: after a screen went off and on, the small window could be three times its size and stay that way. It now goes back by itself.
