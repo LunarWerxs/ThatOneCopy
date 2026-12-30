@@ -7,7 +7,6 @@ What changes in ThatOneCopy, newest first.
 - **Faster, smarter copying and sync:** replaced `walkdir` with a native Win32 directory walker, added duplicate prefiltering, sparse file coalescing, `RenameRule` new-extension support, and `TwoWay` rename detection and locking.
 - **About section in Settings.** Added LunarWerx branding and company links (GitHub, Privacy, and Terms) in Settings.
 - **Connections licensing endpoint.** Moved enterprise seat key activation to `licensing.connectionsapi.com`.
-- **Anonymous usage check-ins.** Added privacy-safe, cookieless `app_open` check-ins and daily feature counts using ThatOneCopy's own key (disabled in debug builds, source checkouts, `DO_NOT_TRACK=1`, or `T1C_NO_PING=1`; no file paths, names, or personal data are sent).
 
 ## 0.7.5, 27 December 2026
 
