@@ -2,6 +2,17 @@
 
 What changes in ThatOneCopy, newest first.
 
+## 0.7.7, 1 January 2027
+
+Please update, above all if you mirror folders. Up to 0.7.6, the first three faults below could lose files.
+
+- **Fixed: a source folder that is itself a link or junction was read as empty.** A mirror then deleted what was at the destination, and a plain copy copied nothing and still said it was finished.
+- **Fixed: a network drop while a folder was being listed** looked like the end of the list, so a mirror could delete files that were only out of reach.
+- **Fixed: two different files could be taken for duplicates** when duplicates were set to be linked or skipped and the checksum was CRC32. They are now compared byte for byte first.
+- Fixed: a mirror could remove links and junctions you had put at the destination.
+- Fixed: in a sync both ways, a long run could be joined by a second one, and a rename that failed was undone by the next sync.
+- New: a source can be a pattern, such as `D:\Photos\*.jpg`.
+
 ## 0.7.6, 30 December 2026
 
 - **Faster, smarter copying and sync:** replaced `walkdir` with a native Win32 directory walker, added duplicate prefiltering, sparse file coalescing, `RenameRule` new-extension support, and `TwoWay` rename detection and locking.
