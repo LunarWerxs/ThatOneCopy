@@ -2,6 +2,10 @@
 
 What changes in ThatOneCopy, newest first.
 
+## 0.7.8, 1 January 2027
+
+- Buying a plan and typing in a license key work again. Please update: older versions can no longer buy.
+
 ## 0.7.7, 1 January 2027
 
 Please update, above all if you mirror folders. Up to 0.7.6, the first three faults below could lose files.
